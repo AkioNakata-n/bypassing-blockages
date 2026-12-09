@@ -4,6 +4,6 @@
 #profile-web-page-url: https://github.com/whoahaow/rjsxrd
 #announce-url: https://raw.githubusercontent.com/whoahaow/rjsxrd/refs/heads/main/githubmirror/bypass/bypass-all.txt
 
-vless://fbcfc513-04da-40dc-ae87-c48466dd1d35@46.149.68.20:8457?encryption=none&flow=xtls-rprx-vision&pbk=Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA&security=reality&sid=802d309a6102f126&sni=ads.x5.ru&type=tcp#[411ms Россия RU 🇷🇺 @vlesstrojan] [unverified]%20t.me%2Frjsxrd
-vless://fbcfc513-04da-40dc-ae87-c48466dd1d35@46.149.68.20:8457?encryption=none&flow=xtls-rprx-vision&pbk=Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA&security=reality&sid=802d309a6102f126&sni=ads.x5.ru&type=tcp&fp=edge#[405ms Россия RU 🇷🇺 @vlesstrojan] [unverified]%20t.me%2Frjsxrd
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.245.153.104:443?encryption=none&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&security=reality&sid=361d0dd59c70516f&sni=5d0319t.nl7.h1clayd.click&type=tcp&fp=ios#[310ms SK SK  @vlesstrojan] [unverified]%20t.me%2Frjsxrd
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.100.119:443?#[117ms Германия DE 🇩🇪 @vlesstrojan] [unverified]%20t.me%2Frjsxrd
+hysteria2://41edb44c8e@103.88.243.142:11592?sni=srv-17e124.21freedom.net#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%28%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%29%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%28%D0%B2%D1%8B%D1%85%D0%BE%D0%B4%202a03%3A6f00%3Aa%3A%3A2%3Ac20b%29%20%7C%20%40RaViraNet%20t.me%2Frjsxrd
+hysteria2://a297506d-7144-40dd-95a8-8f36294ca7ba@2.26.96.162:443?sni=nl.alderfield.apruxdomain.xyz&fp=firefox#[116ms Нидерланды NL 🇳🇱 @vlesstrojan] [unverified]%20t.me%2Frjsxrd
